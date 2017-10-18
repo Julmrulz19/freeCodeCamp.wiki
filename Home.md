@@ -1,10 +1,10 @@
 Welcome to the freeCodeCamp wiki!
 ****Say Hello To HTML Elements
-<h1>Hello World</h1>
+<p>Hello World</p>
 ********Headline with the h2 Element
-<h1>Hello World</h1>
-<h2>CatPhotoApp</h2>
+<p>Hello World</p>
+<p>CatPhotoApp</p>
 ****Inform with the Paragraph Element
-<h1>Hello World</h1>
-<h2>CatPhotoApp</h2>
+<p>Hello World</p>
+<p>CatPhotoApp</p>
 <p>Hello Paragraph</p> 
